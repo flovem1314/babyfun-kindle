@@ -1,0 +1,109 @@
+/* 宝宝乐园 · Kindle 墨水屏版 */
+*{box-sizing:border-box;-webkit-tap-highlight-color:rgba(0,0,0,0);}
+html,body{margin:0;padding:0;background:#fff;color:#000;}
+body{
+  font-family:"Heiti SC","PingFang SC","Microsoft YaHei","Noto Sans CJK SC","SimHei",sans-serif;
+  font-size:26px;line-height:1.5;-webkit-text-size-adjust:none;
+  -webkit-user-select:none;user-select:none;
+}
+.wrap{max-width:680px;margin:0 auto;padding:12px 14px 60px;}
+.hidden{display:none!important;}
+button{
+  font-family:inherit;font-size:22px;color:#000;background:#fff;
+  border:3px solid #000;border-radius:999px;padding:14px 16px;min-height:60px;
+  cursor:pointer;display:block;width:100%;
+}
+button.solid{background:#000;color:#fff;}
+.small{font-size:20px;}
+
+/* ---------- 顶栏 ---------- */
+.topbar{display:table;width:100%;table-layout:fixed;margin-bottom:10px;}
+.topbar .tb-btn{display:table-cell;width:106px;font-size:18px;padding:12px 2px;min-height:58px;vertical-align:middle;}
+.topbar .tb-mid{display:table-cell;text-align:center;padding:0 6px;vertical-align:middle;}
+.tb-t{font-size:28px;font-weight:bold;letter-spacing:1px;}
+.tb-s{font-size:16px;margin-top:3px;line-height:1.3;}
+
+/* ---------- 首页 ---------- */
+.home-head{text-align:center;padding:18px 0 14px;border-bottom:4px solid #000;margin-bottom:14px;}
+.hh1{font-size:42px;font-weight:bold;letter-spacing:4px;}
+.hh2{font-size:19px;margin-top:8px;letter-spacing:1px;}
+.grid{font-size:0;margin:0 -7px;}
+.cell{display:inline-block;width:50%;padding:7px;font-size:26px;vertical-align:top;}
+.grid3 .cell{width:33.33%;}
+.card{border:4px solid #000;border-radius:18px;padding:14px 10px;text-align:center;min-height:220px;}
+.mod{padding:16px 10px;}
+.num{display:inline-block;width:46px;height:46px;line-height:40px;border:4px solid #000;border-radius:50%;font-size:24px;font-weight:bold;margin-bottom:8px;}
+.mtitle{font-size:31px;font-weight:bold;letter-spacing:1px;}
+.mdesc{font-size:20px;margin-top:6px;line-height:1.4;}
+.tips{font-size:20px;line-height:1.7;border-top:3px dashed #000;margin-top:18px;padding-top:12px;}
+.center{text-align:center;}
+
+/* ---------- 通用 ---------- */
+.banner{border:4px dashed #000;border-radius:14px;padding:14px;text-align:center;font-size:28px;font-weight:bold;margin:10px 0 14px;min-height:80px;line-height:1.35;}
+.banner.solidb{border-style:solid;}
+.bigcard{border:4px solid #000;border-radius:20px;padding:16px 14px 20px;text-align:center;margin:8px 0 12px;}
+.hr{border-top:3px solid #000;margin:12px 14px;}
+.row2{display:table;width:100%;table-layout:fixed;border-spacing:10px 0;margin-top:10px;}
+.row2 button{display:table-cell;width:50%;}
+.tabs{display:table;width:100%;table-layout:fixed;border-spacing:8px 0;margin-bottom:10px;}
+.tabs button{display:table-cell;width:auto;font-size:20px;padding:12px 2px;min-height:58px;border-radius:999px;}
+.tabs button.on{background:#000;color:#fff;}
+.pillrow{font-size:0;margin:0 -4px;}
+.pillrow .pc{display:inline-block;width:25%;padding:4px;font-size:19px;vertical-align:top;}
+.pillrow .pc button{font-size:19px;padding:10px 2px;min-height:56px;}
+.pillrow .pc button.on{background:#000;color:#fff;}
+
+/* ---------- 图标 ---------- */
+.ic{display:block;margin:0 auto;}
+svg.ic{fill:none;stroke:#000;stroke-width:5;stroke-linejoin:round;stroke-linecap:round;}
+.box120{width:150px;height:150px;}
+.box80{width:88px;height:88px;}
+.box46{width:64px;height:64px;}
+
+.cn{font-size:29px;font-weight:bold;margin-top:6px;letter-spacing:1px;}
+.sub{font-size:20px;line-height:1.45;margin-top:4px;}
+
+/* ---------- 认一认 ---------- */
+.catcard{padding:12px 8px;min-height:182px;}
+.catname{font-size:25px;font-weight:bold;margin-top:6px;}
+.catnum{font-size:17px;}
+.itemcard{padding:10px 6px;min-height:176px;border-width:3px;border-radius:14px;}
+.itemname{font-size:21px;font-weight:bold;margin-top:4px;}
+.bigicon{width:300px;height:300px;margin:0 auto;}
+.bigcn{font-size:48px;font-weight:bold;letter-spacing:3px;margin-top:8px;}
+.bigen{font-size:21px;letter-spacing:1px;}
+
+/* ---------- 亲卡 ---------- */
+.stars{font-size:0;text-align:center;margin-bottom:4px;}
+.stars .st{display:inline-block;width:36px;height:36px;margin:0 3px;vertical-align:middle;}
+.carden{font-size:37px;font-weight:bold;letter-spacing:1px;line-height:1.25;}
+.cardcn{font-size:40px;font-weight:bold;letter-spacing:3px;line-height:1.3;}
+.cardicon{width:170px;height:170px;margin:10px auto 8px;}
+
+/* ---------- 嘀嘀出发 ---------- */
+.scene{position:relative;border:4px solid #000;border-radius:18px;height:270px;overflow:hidden;margin:8px 0 10px;}
+.road{position:absolute;left:0;right:0;bottom:46px;border-top:5px solid #000;}
+.veh{position:absolute;bottom:52px;width:132px;height:132px;margin-left:-66px;}
+.flag{position:absolute;right:10px;bottom:52px;width:74px;height:88px;}
+.dots{text-align:center;font-size:0;margin:4px 0 10px;padding-bottom:8px;border-bottom:4px solid #000;}
+.dots .d{display:inline-block;width:20px;height:20px;border:4px solid #000;border-radius:50%;margin:0 7px;}
+.dots .d.on{background:#000;}
+
+/* ---------- 魔法板 ---------- */
+.magic{position:relative;border:4px dashed #000;border-radius:18px;height:64vh;min-height:420px;overflow:hidden;background:#fff;}
+.magic .sh{position:absolute;width:74px;height:74px;margin-left:-37px;margin-top:-37px;}
+.magic .hintx{position:absolute;left:0;right:0;top:44%;text-align:center;font-size:22px;color:#000;}
+
+/* ---------- 找谁呀：大选项卡 ---------- */
+#findGrid .card{min-height:290px;padding:18px 10px;}
+#findGrid .box120{width:180px;height:180px;}
+
+#flash{display:none;position:fixed;left:0;top:0;width:100%;height:100%;background:#000;z-index:9999;pointer-events:none;}
+
+@media (max-width:430px){
+  .hh1{font-size:36px;}
+  .mtitle{font-size:27px;}
+  .bigcn{font-size:40px;}
+  .cardcn{font-size:34px;}
+  .carden{font-size:32px;}
+}
