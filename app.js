@@ -322,7 +322,7 @@ function pickGo(i){
 
 function renderGoScene(){
   var g = GO_LIST[S.goIdx];
-  var left = 16 + S.goStep * 15;
+  var left = 18 + S.goStep * 10.5;
   $('goVeh').style.left = left + '%';
   $('goVeh').innerHTML = svgIcon(g.k,'');
   var dots = '';
